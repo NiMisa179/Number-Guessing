@@ -20,7 +20,7 @@ while True:
         break
 
     if hiddenNumber == yourNumber:
-        print("Congrantulations! The hidden number was " + str(yourNumber) + ". You won! You guessed the number with " + str(guess) + "guesses")
+        print("Congrantulations! The hidden number was " + str(yourNumber) + ". You won! You guessed the number with " + str(guess) + " guesses")
         break
     elif hiddenNumber > yourNumber:
         print("The hidden number is greater. Give a bigger number")
